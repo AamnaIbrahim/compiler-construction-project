@@ -1,0 +1,8 @@
+int a;
+int b;
+int total;
+
+a = 15;
+b = 5;
+
+total = a + * b;

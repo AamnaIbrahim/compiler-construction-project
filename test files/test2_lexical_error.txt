@@ -1,0 +1,8 @@
+int a;
+int b;
+
+// invalid character and unclosed comment check
+a = 5 @ 3; 
+
+/* this comment
+is not closed
